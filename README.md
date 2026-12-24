@@ -4,7 +4,7 @@
 
 **Nên dùng trong KTX Khu A/B**, nơi Wi-Fi do AWING cung cấp.
 
-> Đây là công cụ cá nhân, **không liên kết với AWING hay iNET**. Repository này chỉ chứa bộ cài và ghi chú phát hành; mã nguồn được quản lý riêng.
+> Đây là công cụ cá nhân, **không liên kết với AWING hay iNET**. Repository này chỉ chứa bộ cài và ghi chú phát hành; mã nguồn mở (giấy phép MIT) nằm tại [awing-auto-connect](https://github.com/HunHoang1402/awing-auto-connect).
 
 ## Tải về
 
